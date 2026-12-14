@@ -20,7 +20,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: Nitefawkes/mipcode-action@4f863742372e504c6780d45c791615de3f2852d7 # v1.0.2
+      - uses: Nitefawkes/mipcode-action@ee1cd9fd624004157bef47674b078c67f9b6b592 # v1.0.3
 ```
 
 The standard PR checkout compares the merged tree with the base commit from the event. If your workflow checks out the contributor's exact PR head instead, the Action compares it with the common ancestor of the two branches. Missing comparison history or a checkout that belongs to a different PR causes the check to fail.
@@ -31,6 +31,6 @@ The standard PR checkout compares the merged tree with the base commit from the 
 | `base-ref` | Automatic on pull requests | Supply a locally available Git commit or ref to override the comparison. Required for other events. |
 | `fail-on-findings` | `false` | Warnings leave the job green. Set to `'true'` to make findings fail the job. Setup and analysis errors fail in either mode. |
 
-This wrapper runs the static Python delta check from `coherion-mipcode==0.7.1`. It installs the hash-verified wheel from PyPI in a temporary environment. The workflow needs Git history, access to PyPI, and read access to the checked-out repository. It requires no model credentials.
+This wrapper runs the static Python delta check from `coherion-mipcode==0.7.2`. It installs the hash-verified wheel from PyPI in a temporary environment. The workflow needs Git history, access to PyPI, and read access to the checked-out repository. It requires no model credentials.
 
-[MipCode overview](https://coherion.net/mipcode) · [Public finding ledger](https://coherion.net/mipcode/ledger) · [Analyzer source](https://github.com/Nitefawkes/mipcode) · [PyPI release](https://pypi.org/project/coherion-mipcode/0.7.1/)
+[MipCode overview](https://coherion.net/mipcode) · [Public finding ledger](https://coherion.net/mipcode/ledger) · [Analyzer source](https://github.com/Nitefawkes/mipcode) · [PyPI release](https://pypi.org/project/coherion-mipcode/0.7.2/)
